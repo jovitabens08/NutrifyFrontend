@@ -1,9 +1,6 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// In development every request that starts with /api is forwarded to your
-// Express server, so the browser never has to deal with CORS.
-// Change the target if your backend runs on another port.
 export default defineConfig({
   plugins: [react()],
   server: {
@@ -16,6 +13,6 @@ export default defineConfig({
     },
   },
   preview: {
-    allowedHosts: ['https://onrender.com'],
+    allowedHosts: true,
   },
 });
